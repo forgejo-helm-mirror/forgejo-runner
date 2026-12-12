@@ -183,7 +183,7 @@ kubectl:
     registry: docker.io
     repository: alpine/kubectl
     pullPolicy: IfNotPresent
-    tag: 1.36.1@sha256:c5b35e51aadf9eacc43cd301f519ae862a7f480a5b46d1b36b423d93c3b20abe
+    tag: 1.37.4@sha256:136244cac5bf940974aaf48ff41e9a97337d1c48414609a0bdabad914f483fba
 
 serviceAccount:
   # Specifies whether a service account should be created
